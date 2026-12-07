@@ -1,4 +1,5 @@
 # DS1 — Sujet 13 : Architecture hexagonale (Ports & Adapters) et Clean Architecture avec Django
+![CI](https://github.com/ZakariabenMohamed/ds1-hexagonal-django/actions/workflows/ci.yml/badge.svg)
 
 Prototype d'un système de **demande de prêt** dont les règles métier vivent dans un cœur Python pur,
 indépendant de Django. Django, la base de données et le service de scoring sont des **adaptateurs**
